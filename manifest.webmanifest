@@ -1,0 +1,17 @@
+{
+  "name": "Barcelona en transporte público",
+  "short_name": "Mapa BCN",
+  "description": "Barcelona en 3D con todo su transporte público.",
+  "lang": "es",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f0dc",
+  "theme_color": "#f6f0dc",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
