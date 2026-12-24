@@ -1,5 +1,5 @@
 // Guarda la app en el móvil para que abra rápido y también con mala cobertura. El mapa, las calles y los paseos siguen pidiéndose por internet.
-const CACHE = 'mapa-bcn-1';
+const CACHE = 'mapa-bcn-2';
 self.addEventListener('install', (e) => { self.skipWaiting(); e.waitUntil(caches.open(CACHE).then((c) => c.addAll(['./', './transit.json']))); });
 self.addEventListener('activate', (e) => e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k.startsWith('mapa-bcn-') && k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', (e) => {
